@@ -1,34 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48">
-  <!-- BAM Engine Logo (dark mode) — outlined/schematic style -->
-  <!-- Node fill matches PyData theme dark background -->
-
-  <!-- Edges -->
-  <g stroke="#64748B" stroke-width="1.5" stroke-linecap="round">
-    <line x1="24" y1="24" x2="24" y2="6"/>
-    <line x1="24" y1="24" x2="24" y2="42"/>
-    <line x1="24" y1="6" x2="8.4" y2="15"/>
-    <line x1="24" y1="6" x2="39.6" y2="15"/>
-    <line x1="24" y1="42" x2="8.4" y2="33"/>
-    <line x1="24" y1="42" x2="39.6" y2="33"/>
-  </g>
-
-  <!-- Household nodes (bright cyan outline) -->
-  <circle cx="39.6" cy="15" r="3" fill="#14181e" stroke="#22D3EE" stroke-width="2"/>
-  <circle cx="39.6" cy="33" r="3" fill="#14181e" stroke="#22D3EE" stroke-width="2"/>
-  <circle cx="8.4" cy="33" r="3" fill="#14181e" stroke="#22D3EE" stroke-width="2"/>
-  <circle cx="8.4" cy="15" r="3" fill="#14181e" stroke="#22D3EE" stroke-width="2"/>
-
-  <!-- Firm nodes (light blue outline) -->
-  <circle cx="24" cy="6" r="4" fill="#14181e" stroke="#60A5FA" stroke-width="2"/>
-  <circle cx="24" cy="42" r="4" fill="#14181e" stroke="#60A5FA" stroke-width="2"/>
-
-  <!-- Bank node (bright amber outline) -->
-  <circle cx="24" cy="24" r="5.5" fill="#14181e" stroke="#FBBF24" stroke-width="2.5"/>
-
-  <!-- Wordmark -->
-  <text x="56" y="24" dominant-baseline="central"
-        font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif"
-        font-size="22" letter-spacing="-0.3">
-    <tspan font-weight="700" fill="#60A5FA">BAM</tspan><tspan dx="4" font-weight="400" fill="#CBD5E1">Engine</tspan>
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" role="img" aria-label="BAM Engine">
+  <!-- BAM Engine logo (dark mode): the icon and the wordmark -->
+  <svg x="0" y="0" width="48" height="48" viewBox="0 0 128 128"><defs><clipPath id="bam-round"><rect width="128" height="128" rx="28"/></clipPath></defs><g clip-path="url(#bam-round)"><defs>
+<radialGradient id="be-bg" cx="64" cy="50" r="100" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1d2c4d"/><stop offset="0.55" stop-color="#0f172a"/><stop offset="1" stop-color="#060a15"/></radialGradient>
+<linearGradient id="be-plate" x1="0" y1="20" x2="0" y2="108" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1e2b47"/><stop offset="1" stop-color="#101a30"/></linearGradient>
+<linearGradient id="be-rim" x1="30" y1="20" x2="98" y2="108" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7c8ba3"/><stop offset="0.5" stop-color="#334155"/><stop offset="1" stop-color="#1e293b"/></linearGradient>
+<linearGradient id="be-edge" x1="0" y1="24" x2="0" y2="104" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#cbd5e1"/><stop offset="1" stop-color="#64748b"/></linearGradient>
+<radialGradient id="be-bank" cx="60.52" cy="59.94" r="14.5" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff1c2"/><stop offset="0.5" stop-color="#f59e0b"/><stop offset="1" stop-color="#a2560a"/></radialGradient><radialGradient id="be-bank-glow" cx="64" cy="64" r="22.04" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.45"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient>
+<radialGradient id="be-f0" cx="61.48" cy="21.46" r="10.5" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#dbeafe"/><stop offset="0.5" stop-color="#3b82f6"/><stop offset="1" stop-color="#1e3a8a"/></radialGradient><radialGradient id="be-f0-glow" cx="64" cy="24.4" r="15.959999999999999" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3b82f6" stop-opacity="0.45"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient><radialGradient id="be-f1" cx="61.48" cy="100.66" r="10.5" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#dbeafe"/><stop offset="0.5" stop-color="#3b82f6"/><stop offset="1" stop-color="#1e3a8a"/></radialGradient><radialGradient id="be-f1-glow" cx="64" cy="103.6" r="15.959999999999999" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3b82f6" stop-opacity="0.45"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+<radialGradient id="be-h0" cx="27.76" cy="41.96" r="8" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#cffafe"/><stop offset="0.5" stop-color="#06b6d4"/><stop offset="1" stop-color="#0e5566"/></radialGradient><radialGradient id="be-h0-glow" cx="29.68" cy="44.2" r="12.16" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#06b6d4" stop-opacity="0.45"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></radialGradient><radialGradient id="be-h1" cx="96.4" cy="41.96" r="8" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#cffafe"/><stop offset="0.5" stop-color="#06b6d4"/><stop offset="1" stop-color="#0e5566"/></radialGradient><radialGradient id="be-h1-glow" cx="98.32" cy="44.2" r="12.16" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#06b6d4" stop-opacity="0.45"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></radialGradient><radialGradient id="be-h2" cx="27.76" cy="81.56" r="8" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#cffafe"/><stop offset="0.5" stop-color="#06b6d4"/><stop offset="1" stop-color="#0e5566"/></radialGradient><radialGradient id="be-h2-glow" cx="29.68" cy="83.8" r="12.16" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#06b6d4" stop-opacity="0.45"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></radialGradient><radialGradient id="be-h3" cx="96.4" cy="81.56" r="8" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#cffafe"/><stop offset="0.5" stop-color="#06b6d4"/><stop offset="1" stop-color="#0e5566"/></radialGradient><radialGradient id="be-h3-glow" cx="98.32" cy="83.8" r="12.16" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#06b6d4" stop-opacity="0.45"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></radialGradient>
+<pattern id="be-grid" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r=".7" fill="#94a3b8" fill-opacity=".14"/></pattern>
+</defs>
+<rect width="128" height="128" fill="url(#be-bg)"/>
+<rect width="128" height="128" fill="url(#be-grid)"/>
+<path d="M64 24.4L98.32 44.2L98.32 83.8L64 103.6L29.68 83.8L29.68 44.2Z" fill="url(#be-plate)" stroke="url(#be-rim)" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M64 24.4L98.32 44.2L98.32 83.8L64 103.6L29.68 83.8L29.68 44.2Z" fill="none" stroke="#fff" stroke-opacity=".06" stroke-width="6" stroke-linejoin="round" transform="translate(64 64) scale(.86) translate(-64 -64)"/>
+<g stroke="url(#be-edge)" stroke-width="3.3" stroke-linecap="round"><line x1="64" y1="64" x2="64" y2="24.4"/><line x1="64" y1="64" x2="64" y2="103.6"/><line x1="64" y1="24.4" x2="29.68" y2="44.2"/><line x1="64" y1="24.4" x2="98.32" y2="44.2"/><line x1="64" y1="103.6" x2="29.68" y2="83.8"/><line x1="64" y1="103.6" x2="98.32" y2="83.8"/></g>
+<circle cx="64" cy="48.95" r="1.5" fill="#e2e8f0" fill-opacity=".85"/><circle cx="64" cy="88.55" r="1.5" fill="#e2e8f0" fill-opacity=".85"/><circle cx="46.84" cy="34.3" r="1.5" fill="#e2e8f0" fill-opacity=".85"/><circle cx="81.16" cy="34.3" r="1.5" fill="#e2e8f0" fill-opacity=".85"/><circle cx="46.84" cy="93.7" r="1.5" fill="#e2e8f0" fill-opacity=".85"/><circle cx="81.16" cy="93.7" r="1.5" fill="#e2e8f0" fill-opacity=".85"/>
+<circle cx="29.68" cy="44.2" r="12.16" fill="url(#be-h0-glow)"/><circle cx="29.68" cy="44.2" r="8.600000000000001" fill="#0a1022"/><circle cx="29.68" cy="44.2" r="6.4" fill="url(#be-h0)"/><circle cx="29.68" cy="44.2" r="6.4" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".8"/><ellipse cx="27.63" cy="41.77" rx="2.43" ry="1.54" transform="rotate(-30 27.63 41.77)" fill="#fff" fill-opacity=".75"/><circle cx="98.32" cy="44.2" r="12.16" fill="url(#be-h1-glow)"/><circle cx="98.32" cy="44.2" r="8.600000000000001" fill="#0a1022"/><circle cx="98.32" cy="44.2" r="6.4" fill="url(#be-h1)"/><circle cx="98.32" cy="44.2" r="6.4" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".8"/><ellipse cx="96.27" cy="41.77" rx="2.43" ry="1.54" transform="rotate(-30 96.27 41.77)" fill="#fff" fill-opacity=".75"/><circle cx="29.68" cy="83.8" r="12.16" fill="url(#be-h2-glow)"/><circle cx="29.68" cy="83.8" r="8.600000000000001" fill="#0a1022"/><circle cx="29.68" cy="83.8" r="6.4" fill="url(#be-h2)"/><circle cx="29.68" cy="83.8" r="6.4" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".8"/><ellipse cx="27.63" cy="81.37" rx="2.43" ry="1.54" transform="rotate(-30 27.63 81.37)" fill="#fff" fill-opacity=".75"/><circle cx="98.32" cy="83.8" r="12.16" fill="url(#be-h3-glow)"/><circle cx="98.32" cy="83.8" r="8.600000000000001" fill="#0a1022"/><circle cx="98.32" cy="83.8" r="6.4" fill="url(#be-h3)"/><circle cx="98.32" cy="83.8" r="6.4" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".8"/><ellipse cx="96.27" cy="81.37" rx="2.43" ry="1.54" transform="rotate(-30 96.27 81.37)" fill="#fff" fill-opacity=".75"/>
+<circle cx="64" cy="24.4" r="15.959999999999999" fill="url(#be-f0-glow)"/><circle cx="64" cy="24.4" r="10.600000000000001" fill="#0a1022"/><circle cx="64" cy="24.4" r="8.4" fill="url(#be-f0)"/><circle cx="64" cy="24.4" r="8.4" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".8"/><ellipse cx="61.31" cy="21.21" rx="3.19" ry="2.02" transform="rotate(-30 61.31 21.21)" fill="#fff" fill-opacity=".75"/><circle cx="64" cy="103.6" r="15.959999999999999" fill="url(#be-f1-glow)"/><circle cx="64" cy="103.6" r="10.600000000000001" fill="#0a1022"/><circle cx="64" cy="103.6" r="8.4" fill="url(#be-f1)"/><circle cx="64" cy="103.6" r="8.4" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".8"/><ellipse cx="61.31" cy="100.41" rx="3.19" ry="2.02" transform="rotate(-30 61.31 100.41)" fill="#fff" fill-opacity=".75"/>
+<circle cx="64" cy="64" r="22.04" fill="url(#be-bank-glow)"/><circle cx="64" cy="64" r="13.8" fill="#0a1022"/><circle cx="64" cy="64" r="11.6" fill="url(#be-bank)"/><circle cx="64" cy="64" r="11.6" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".8"/><ellipse cx="60.29" cy="59.59" rx="4.41" ry="2.78" transform="rotate(-30 60.29 59.59)" fill="#fff" fill-opacity=".75"/></g></svg>
+  <text x="56" y="24" dominant-baseline="central" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="22" letter-spacing="-0.3"><tspan font-weight="700" fill="#60A5FA">BAM</tspan><tspan dx="4" font-weight="400" fill="#CBD5E1">Engine</tspan></text>
 </svg>
